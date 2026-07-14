@@ -1,0 +1,73 @@
+:root {
+  /* Color tokens — "mission control" palette, light gradient variant */
+  --bg: #f6f4ef;
+  --bg-raised: #ffffff;
+  --panel: #fbfaf6;
+  --border: rgba(20, 26, 40, 0.08);
+  --border-strong: rgba(20, 26, 40, 0.14);
+  --text: #1b2130;
+  --text-muted: #656f83;
+  --amber: #e08a2b;
+  --amber-dim: #a97a3c;
+  --teal: #159c85;
+  --danger: #d1453a;
+
+  /* Type tokens */
+  --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Courier New", monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 12% 0%, rgba(21, 156, 133, 0.14), transparent 42%),
+    radial-gradient(circle at 88% 12%, rgba(224, 138, 43, 0.16), transparent 45%),
+    linear-gradient(180deg, #fdfbf6 0%, #f3efe6 55%, #eef1ee 100%);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--amber);
+  color: #14100a;
+}
+
+:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
